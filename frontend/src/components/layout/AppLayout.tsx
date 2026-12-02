@@ -1,0 +1,17 @@
+import { Link, Outlet } from '@tanstack/react-router'
+import { Toaster } from 'sonner'
+
+export function AppLayout() {
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-900">
+      <header className="flex gap-4 border-b bg-white px-6 py-3 text-sm font-medium">
+        <span className="font-bold">CRM LIIOT</span>
+        <Link to="/" className="[&.active]:text-blue-600">Inicio</Link>
+      </header>
+      <main className="p-6">
+        <Outlet />
+      </main>
+      <Toaster />
+    </div>
+  )
+}
